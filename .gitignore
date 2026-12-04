@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+
+# secrets
+.env
+.env.local
+.env.*.local
+
+# build and test output
+.next
+out
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
+next-env.d.ts
+
+# os / editor
+.DS_Store
+Thumbs.db
+npm-debug.log*
+
+# OCR engine files copied from node_modules by scripts/copy-ocr-assets.ts
+/public/ocr/
+
+# Vercel local project state
+.vercel/
+

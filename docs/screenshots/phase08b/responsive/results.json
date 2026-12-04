@@ -1,0 +1,1432 @@
+[
+ {
+  "route": "/",
+  "width": 320,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 320,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 320,
+  "overflow": 36,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324",
+   "li right=356",
+   "div[demo-card-inventory] right=356"
+  ],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[own-files] 246x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/import",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 5,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "button 159x20",
+   "button 171x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/schema",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 26,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 168x20",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/workflow",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 34,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "button 34x20",
+   "button 182x16"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/studio",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 38,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a[open-draft-app] 167x20",
+   "a 47x20"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[revision-file] 254x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324"
+  ],
+  "small": 7,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 320,
+  "overflow": 4,
+  "wide": [
+   "div right=324",
+   "button[open-palette] right=324",
+   "span right=344"
+  ],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/runtime",
+  "width": 320,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[own-files] 286x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/import",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 4,
+  "smallExamples": [
+   "button 159x20",
+   "button 171x20",
+   "button 184x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/schema",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 25,
+  "smallExamples": [
+   "a 168x20",
+   "input 13x13",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/workflow",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 36,
+  "smallExamples": [
+   "button 34x20",
+   "button 182x16",
+   "button 173x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/studio",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 37,
+  "smallExamples": [
+   "a[open-draft-app] 167x20",
+   "a 47x20",
+   "input[page-nav] 13x13"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[revision-file] 294x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 6,
+  "smallExamples": [
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13",
+   "input[bundle-entity-Supplier] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/runtime",
+  "width": 360,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[own-files] 316x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/import",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 4,
+  "smallExamples": [
+   "button 159x20",
+   "button 171x20",
+   "button 184x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/schema",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 25,
+  "smallExamples": [
+   "a 168x20",
+   "input 13x13",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/workflow",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 37,
+  "smallExamples": [
+   "button 34x20",
+   "button 182x16",
+   "button 173x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/studio",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 37,
+  "smallExamples": [
+   "a[open-draft-app] 167x20",
+   "a 47x20",
+   "input[page-nav] 13x13"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[revision-file] 324x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 6,
+  "smallExamples": [
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13",
+   "input[bundle-entity-Supplier] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/runtime",
+  "width": 390,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[own-files] 356x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/import",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 4,
+  "smallExamples": [
+   "button 159x20",
+   "button 171x20",
+   "button 184x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/schema",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 25,
+  "smallExamples": [
+   "a 168x20",
+   "input 13x13",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/workflow",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 39,
+  "smallExamples": [
+   "button 34x20",
+   "button 182x16",
+   "button 173x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/studio",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 37,
+  "smallExamples": [
+   "a[open-draft-app] 167x20",
+   "a 47x20",
+   "input[page-nav] 13x13"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "input[revision-file] 364x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 6,
+  "smallExamples": [
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13",
+   "input[bundle-entity-Supplier] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 430,
+  "overflow": 0,
+  "wide": [
+   "span right=560"
+  ],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/runtime",
+  "width": 430,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[own-files] 333x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/import",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 5,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "button 159x20",
+   "button 171x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/schema",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 26,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 168x20",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/workflow",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 40,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "button 34x20",
+   "button 182x16"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/studio",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 38,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a[open-draft-app] 167x20",
+   "a 47x20"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[revision-file] 686x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 7,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40",
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "button[mobile-nav-toggle] 22x40"
+  ]
+ },
+ {
+  "route": "/runtime",
+  "width": 768,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 10x20",
+   "input[own-files] 325x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 14x20"
+  ]
+ },
+ {
+  "route": "/import",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 5,
+  "smallExamples": [
+   "a 13x20",
+   "button 159x20",
+   "button 171x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 8x20"
+  ]
+ },
+ {
+  "route": "/schema",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 26,
+  "smallExamples": [
+   "a 16x20",
+   "a 168x20",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 13x20"
+  ]
+ },
+ {
+  "route": "/workflow",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 13x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 11x20"
+  ]
+ },
+ {
+  "route": "/studio",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 38,
+  "smallExamples": [
+   "a 8x20",
+   "a[open-draft-app] 167x20",
+   "a 47x20"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 10x20",
+   "input[revision-file] 670x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 9x20",
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 14x20",
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 7,
+  "smallExamples": [
+   "a 8x20",
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 13x20"
+  ]
+ },
+ {
+  "route": "/runtime",
+  "width": 1024,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "input[own-files] 517x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/import",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 5,
+  "smallExamples": [
+   "a 160x20",
+   "button 159x20",
+   "button 171x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/schema",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 26,
+  "smallExamples": [
+   "a 160x20",
+   "a 168x20",
+   "input 13x13"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/workflow",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/studio",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 38,
+  "smallExamples": [
+   "a 160x20",
+   "a[open-draft-app] 167x20",
+   "a 47x20"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 160x20",
+   "input[revision-file] 1054x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 160x20",
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 160x20",
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 7,
+  "smallExamples": [
+   "a 160x20",
+   "input[bundle-entity-DepartmentBudget] 13x13",
+   "input[bundle-entity-PurchaseRequest] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/runtime",
+  "width": 1440,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/demo",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ },
+ {
+  "route": "/projects/new",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "input[own-files] 517x20"
+  ]
+ },
+ {
+  "route": "/workspace",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/import",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 6,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "button 159x20"
+  ]
+ },
+ {
+  "route": "/explorer",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/schema",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 27,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "a 168x20"
+  ]
+ },
+ {
+  "route": "/rules",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/workflow",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/lab",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/studio",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 1,
+  "smallExamples": [
+   "a 72x20"
+  ]
+ },
+ {
+  "route": "/history",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 3,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "input[revision-file] 1054x20"
+  ]
+ },
+ {
+  "route": "/guard",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 3,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "a 46x20"
+  ]
+ },
+ {
+  "route": "/analytics",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 3,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "a 133x20"
+  ]
+ },
+ {
+  "route": "/port",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 8,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20",
+   "input[bundle-entity-DepartmentBudget] 13x13"
+  ]
+ },
+ {
+  "route": "/publish",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 2,
+  "smallExamples": [
+   "a 120x20",
+   "a 160x20"
+  ]
+ },
+ {
+  "route": "/runtime",
+  "width": 1920,
+  "overflow": 0,
+  "wide": [],
+  "small": 0,
+  "smallExamples": []
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "organisation": "Example Co",
+  "limits": {
+    "daily": 500,
+    "monthly": 5000
+  },
+  "regions": [
+    "EU",
+    "US"
+  ],
+  "enabled": true,
+  "notes": null
+}

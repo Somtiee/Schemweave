@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Workflow core validation",
+      "trigger": "PostFileSave",
+      "description": "Runs the core type check and Vitest core project when a WeaveSpec, expression, workflow, WeaveFlow (flow), WeaveLab (lab), generated-application (app), WeaveInsights (insights), WeaveDeploy (deploy), WeaveSync (sync) or WeavePort (port) core source file is saved. Read-only checks.",
+      "matcher": "(^|[\\\\/])src[\\\\/]core[\\\\/](weavespec|expression|workflow|flow|lab|app|insights|deploy|sync|port)[\\\\/].*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "npm run test:core",
+        "timeout": 120
+      }
+    }
+  ]
+}

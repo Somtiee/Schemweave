@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Spec task validation",
+      "trigger": "PostTaskExec",
+      "description": "Runs type check and lint after a spec task completes. Read-only checks.",
+      "action": {
+        "type": "command",
+        "command": "npm run validate:quick",
+        "timeout": 120
+      }
+    }
+  ]
+}

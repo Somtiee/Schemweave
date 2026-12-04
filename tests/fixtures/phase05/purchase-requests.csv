@@ -1,0 +1,9 @@
+Request Number,Description,Cost Center,Amount
+PR-0001,Office chairs,CC-100,12500.00
+PR-0002,Lab microscopes,CC-200,49999.99
+PR-0003,Roof repair,CC-300,50000.00
+PR-0004,Forklift lease,CC-600,50000.01
+PR-0005,Server room cooling,CC-100,500000.00
+PR-0006,Research vehicles,CC-200,500000.01
+PR-0007,Training licences,CC-400,3000.00
+PR-0008,Pallet racks,CC-500,900.00

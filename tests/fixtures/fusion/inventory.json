@@ -1,0 +1,28 @@
+[
+  {
+    "sku": "SKU-1",
+    "name": "Widget",
+    "price": 4.5,
+    "tags": [
+      "a",
+      "b"
+    ],
+    "supplier": {
+      "id": "S-1",
+      "country": "NO"
+    }
+  },
+  {
+    "sku": "SKU-2",
+    "name": "Gadget",
+    "price": null,
+    "active": true
+  },
+  {},
+  {
+    "sku": "SKU-3",
+    "name": "Gizmo",
+    "price": 9,
+    "active": false
+  }
+]

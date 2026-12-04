@@ -1,0 +1,251 @@
+{
+  "applicationVersions": [],
+  "auditEvents": [],
+  "businessRules": [
+    {
+      "expression": "event.quantity >= 0",
+      "id": "br-nonnegative-stock",
+      "manualAuthorship": true,
+      "sourceReferences": [],
+      "status": "approved"
+    }
+  ],
+  "dashboardDefinitions": [
+    {
+      "entityId": "ent-item",
+      "id": "dash-inventory",
+      "widgets": [
+        {
+          "entityId": "ent-item",
+          "id": "widget-item-count",
+          "kind": "recordCount"
+        }
+      ]
+    }
+  ],
+  "documentRevisions": [],
+  "entities": [
+    {
+      "fields": [
+        {
+          "fieldType": "string",
+          "id": "fld-item-sku",
+          "isPrimaryKey": true,
+          "name": "sku",
+          "sourceReferences": []
+        },
+        {
+          "fieldType": "string",
+          "id": "fld-item-name",
+          "isPrimaryKey": false,
+          "name": "name",
+          "sourceReferences": []
+        },
+        {
+          "fieldType": "integer",
+          "id": "fld-item-qty",
+          "isPrimaryKey": false,
+          "name": "quantityOnHand",
+          "sourceReferences": []
+        },
+        {
+          "fieldType": "reference",
+          "foreignKey": {
+            "entityId": "ent-supplier"
+          },
+          "id": "fld-item-supplier",
+          "isPrimaryKey": false,
+          "name": "supplierId",
+          "sourceReferences": []
+        }
+      ],
+      "id": "ent-item",
+      "name": "Item",
+      "sourceReferences": []
+    },
+    {
+      "fields": [
+        {
+          "fieldType": "string",
+          "id": "fld-supplier-id",
+          "isPrimaryKey": true,
+          "name": "id",
+          "sourceReferences": []
+        },
+        {
+          "fieldType": "string",
+          "id": "fld-supplier-name",
+          "isPrimaryKey": false,
+          "name": "name",
+          "sourceReferences": []
+        }
+      ],
+      "id": "ent-supplier",
+      "name": "Supplier",
+      "sourceReferences": []
+    }
+  ],
+  "formDefinitions": [
+    {
+      "entityId": "ent-item",
+      "id": "form-item",
+      "inputs": [
+        {
+          "fieldId": "fld-item-sku",
+          "order": 0
+        },
+        {
+          "fieldId": "fld-item-name",
+          "order": 1
+        },
+        {
+          "fieldId": "fld-item-qty",
+          "order": 2
+        }
+      ]
+    }
+  ],
+  "importedDocuments": [],
+  "relationships": [
+    {
+      "cardinality": "one-to-many",
+      "fromEntityId": "ent-supplier",
+      "id": "rel-supplier-item",
+      "sourceReferences": [],
+      "toEntityId": "ent-item"
+    }
+  ],
+  "roles": [],
+  "simulationScenarios": [
+    {
+      "assertions": [
+        {
+          "expected": "st-approved",
+          "id": "asr-final-state",
+          "kind": "finalState"
+        }
+      ],
+      "events": [
+        {
+          "name": "submit"
+        },
+        {
+          "name": "approve"
+        }
+      ],
+      "id": "scn-approve-order",
+      "initialRecords": {
+        "ent-item": [
+          {
+            "id": "item-1",
+            "name": "Synthetic Widget",
+            "quantityOnHand": 10,
+            "sku": "SKU-0001",
+            "supplierId": "sup-1"
+          }
+        ],
+        "ent-supplier": [
+          {
+            "id": "sup-1",
+            "name": "Northwind Synthetic Supply Co."
+          }
+        ]
+      },
+      "workflowId": "wf-purchase-order"
+    }
+  ],
+  "specVersion": "1.0.0",
+  "tableDefinitions": [
+    {
+      "columns": [
+        {
+          "fieldId": "fld-item-sku",
+          "order": 0,
+          "visible": true
+        },
+        {
+          "fieldId": "fld-item-name",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "fieldId": "fld-item-qty",
+          "order": 2,
+          "visible": true
+        }
+      ],
+      "entityId": "ent-item",
+      "id": "table-item"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf-purchase-order",
+      "name": "PurchaseOrderStatus",
+      "states": [
+        {
+          "id": "st-draft",
+          "isFinal": false,
+          "isInitial": true,
+          "label": "Draft"
+        },
+        {
+          "id": "st-submitted",
+          "isFinal": false,
+          "isInitial": false,
+          "label": "Submitted"
+        },
+        {
+          "id": "st-approved",
+          "isFinal": false,
+          "isInitial": false,
+          "label": "Approved"
+        },
+        {
+          "id": "st-rejected",
+          "isFinal": true,
+          "isInitial": false,
+          "label": "Rejected"
+        }
+      ],
+      "transitions": [
+        {
+          "actions": [],
+          "event": "submit",
+          "from": "st-draft",
+          "id": "tr-submit",
+          "priority": 0,
+          "to": "st-submitted"
+        },
+        {
+          "actions": [
+            {
+              "name": "appendAuditEvent",
+              "params": {
+                "actionCode": "PO_APPROVED",
+                "subjectId": "po-synthetic-1"
+              }
+            }
+          ],
+          "event": "approve",
+          "from": "st-submitted",
+          "id": "tr-approve",
+          "priority": 0,
+          "to": "st-approved"
+        },
+        {
+          "actions": [],
+          "event": "reject",
+          "from": "st-submitted",
+          "id": "tr-reject",
+          "priority": 1,
+          "to": "st-rejected"
+        }
+      ]
+    }
+  ],
+  "workspaceMeta": {
+    "id": "ws-inventory",
+    "name": "Inventory Sample (synthetic)"
+  }
+}

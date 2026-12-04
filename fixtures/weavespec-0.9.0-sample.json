@@ -1,0 +1,73 @@
+{
+  "businessRules": [
+    {
+      "enabled": true,
+      "expression": "event.value >= 0",
+      "id": "br-enabled",
+      "manualAuthorship": true
+    },
+    {
+      "enabled": false,
+      "expression": "event.value < 100",
+      "id": "br-disabled",
+      "manualAuthorship": true
+    }
+  ],
+  "entities": [
+    {
+      "fields": [
+        {
+          "fieldType": "string",
+          "id": "fld-asset-tag",
+          "isPrimaryKey": true,
+          "name": "tag"
+        },
+        {
+          "fieldType": "string",
+          "id": "fld-asset-label",
+          "name": "label"
+        }
+      ],
+      "id": "ent-asset",
+      "name": "Asset"
+    }
+  ],
+  "specVersion": "0.9.0",
+  "workflows": [
+    {
+      "id": "wf-maintenance",
+      "name": "MaintenanceTicket",
+      "states": [
+        {
+          "id": "st-open",
+          "isInitial": true,
+          "label": "Open"
+        },
+        {
+          "id": "st-closed",
+          "isFinal": true,
+          "label": "Closed"
+        }
+      ],
+      "transitions": [
+        {
+          "event": "close",
+          "from": "st-open",
+          "id": "tr-close",
+          "to": "st-closed"
+        },
+        {
+          "event": "reopen",
+          "from": "st-closed",
+          "id": "tr-reopen",
+          "priority": 2,
+          "to": "st-open"
+        }
+      ]
+    }
+  ],
+  "workspaceMeta": {
+    "id": "ws-legacy",
+    "name": "Legacy Sample (synthetic)"
+  }
+}

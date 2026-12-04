@@ -1,0 +1,52 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields [7 0 R] >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Annots [7 0 R] >>
+endobj
+4 0 obj
+<<  /Length 984 >>
+stream
+BT /F2 18 Tf 72 740 Td (Purchasing Policy \(synthetic\)) Tj ET
+BT /F1 11 Tf 72 716 Td (This policy governs purchase orders for the example company.) Tj ET
+BT /F2 14 Tf 72 688 Td (1. Approval thresholds) Tj ET
+BT /F2 11 Tf 72 664 Td (Amount) Tj ET BT /F2 11 Tf 240 664 Td (Approver) Tj ET BT /F2 11 Tf 400 664 Td (Deadline) Tj ET
+BT /F1 11 Tf 72 646 Td (Up to 1000) Tj ET BT /F1 11 Tf 240 646 Td (Team lead) Tj ET BT /F1 11 Tf 400 646 Td (2 days) Tj ET
+BT /F1 11 Tf 72 628 Td (Up to 10000) Tj ET BT /F1 11 Tf 240 628 Td (Department head) Tj ET BT /F1 11 Tf 400 628 Td (5 days) Tj ET
+BT /F2 14 Tf 72 596 Td (2. Procedure) Tj ET
+BT /F1 11 Tf 72 574 Td (1. Create the purchase request in the system.) Tj ET
+BT /F1 11 Tf 72 556 Td (2. Attach the supplier quote.) Tj ET
+BT /F1 11 Tf 72 538 Td (3. Route the request for approval.) Tj ET
+BT /F1 11 Tf 72 512 Td (Purchase orders above 10000 must be approved by a director.) Tj ET
+BT /F1 11 Tf 72 490 Td (Requester name: ________________) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (Department) /Rect [72 440 300 458] /F 4 /P 3 0 R /V (Procurement) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000096 00000 n 
+0000000153 00000 n 
+0000000305 00000 n 
+0000001341 00000 n 
+0000001411 00000 n 
+0000001486 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1615
+%%EOF

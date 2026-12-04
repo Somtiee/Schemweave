@@ -1,0 +1,5 @@
+Order;Customer;Total;Placed
+O-100;Acme;12.50;2026-01-02
+O-101;Contoso;3.00;2026-01-03
+
+O-102;Northwind;7.25;2026-01-04

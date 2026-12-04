@@ -1,0 +1,9 @@
+PURCHASE REQUEST PROCEDURE
+
+This procedure is synthetic test material.
+
+1. The requester submits the purchase request form.
+2. The supervisor reviews the request.
+3. Finance checks the request against the budget.
+4. The director signs off the request when director approval is required.
+5. Procurement places the order.

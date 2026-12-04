@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+/* Design tokens. Light values are the defaults; the .dark block maps each color to its -dark twin. */
+@theme static {
+  --color-bg: #f7f8f5;
+  --color-bg-dark: #101714;
+  --color-surface: #ffffff;
+  --color-surface-dark: #171f1b;
+  --color-surface-2: #eef1ec;
+  --color-surface-2-dark: #202b24;
+  --color-fg: #17231e;
+  --color-fg-dark: #f0f5f0;
+  --color-muted: #55645b;
+  --color-muted-dark: #a2b0a6;
+  --color-border: #dfe5de;
+  --color-border-dark: #303d34;
+  --color-border-strong: #76857b;
+  --color-border-strong-dark: #6e8076;
+  --color-primary: #224b3c;
+  --color-primary-dark: #83c49b;
+  --color-primary-fg: #ffffff;
+  --color-primary-fg-dark: #101714;
+  --color-primary-soft: #e3eee5;
+  --color-primary-soft-dark: #1c2e24;
+  --color-accent: #3f6b55;
+  --color-accent-dark: #6fb08c;
+  --color-accent-soft: #e6efe8;
+  --color-accent-soft-dark: #1b2a22;
+  --color-success: #17653f;
+  --color-success-dark: #5fd08f;
+  --color-success-soft: #d3ecdd;
+  --color-success-soft-dark: #143323;
+  --color-warning: #85470a;
+  --color-warning-dark: #f2b84b;
+  --color-danger: #b0261c;
+  /* Brand second thread: the logic thread of the mark and the "rule" highlight in diagrams. Not a status color. */
+  --color-thread: #a8742a;
+  --color-thread-dark: #d8b45f;
+  --color-danger-dark: #f28b82;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18.66px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 44px;
+  --text-4xl: 60px;
+}
+
+.dark {
+  --color-bg: var(--color-bg-dark);
+  --color-surface: var(--color-surface-dark);
+  --color-surface-2: var(--color-surface-2-dark);
+  --color-fg: var(--color-fg-dark);
+  --color-muted: var(--color-muted-dark);
+  --color-border: var(--color-border-dark);
+  --color-border-strong: var(--color-border-strong-dark);
+  --color-primary: var(--color-primary-dark);
+  --color-primary-fg: var(--color-primary-fg-dark);
+  --color-primary-soft: var(--color-primary-soft-dark);
+  --color-accent: var(--color-accent-dark);
+  --color-accent-soft: var(--color-accent-soft-dark);
+  --color-success: var(--color-success-dark);
+  --color-success-soft: var(--color-success-soft-dark);
+  --color-warning: var(--color-warning-dark);
+  --color-danger: var(--color-danger-dark);
+  --color-thread: var(--color-thread-dark);
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ---- Phase 08B typography and surface rules. Tokens above are the source of truth; these are shared utilities. ---- */
+:root {
+  --shadow-sm: 0 1px 2px rgb(23 35 30 / 0.06);
+  --shadow-md: 0 8px 24px -8px rgb(23 35 30 / 0.16), 0 2px 6px rgb(23 35 30 / 0.06);
+}
+.dark {
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 10px 28px -10px rgb(0 0 0 / 0.6), 0 2px 6px rgb(0 0 0 / 0.35);
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+/* Money, counts and dates line up in tables and key figures. */
+table,
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+/* Fluid display sizes: 36 px on a 320 px phone up to 68 px on wide screens, so the headline never breaks a word. */
+.sw-display {
+  font-size: clamp(2.25rem, 1.3rem + 3.1vw, 3.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+.sw-title {
+  font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+.sw-lead {
+  font-size: clamp(1.0625rem, 0.98rem + 0.45vw, 1.3125rem);
+  line-height: 1.55;
+}
+.sw-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+/* A framed product screenshot: a quiet window edge, no glow. */
+.sw-frame {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+/* Scroll reveal, only where the browser supports scroll-driven animation and motion is allowed. Otherwise content is static. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sw-reveal {
+      animation: sw-fade-up both linear;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+}
+
+:target {
+  scroll-margin-top: 88px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ---- Decorative motion. Every animation ends in its final visual state and uses fill-mode both. ---- */
+@keyframes sw-draw {
+  from {
+    stroke-dashoffset: var(--sw-len, 480);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sw-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes sw-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes sw-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.sw-thread {
+  stroke-dasharray: 480;
+  stroke-dashoffset: 480;
+  animation: sw-draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sw-thread-flow {
+  stroke-dasharray: 6 10;
+  animation: sw-flow 2.4s linear infinite;
+}
+.sw-fade-up {
+  animation: sw-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sw-pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sw-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sw-d1 {
+  animation-delay: 0.1s;
+}
+.sw-d2 {
+  animation-delay: 0.3s;
+}
+.sw-d3 {
+  animation-delay: 0.5s;
+}
+.sw-d4 {
+  animation-delay: 0.8s;
+}
+.sw-d5 {
+  animation-delay: 1.1s;
+}
+.sw-d6 {
+  animation-delay: 1.5s;
+}
+.sw-d7 {
+  animation-delay: 1.9s;
+}
+
+/* Subtle document grain for premium neutral surfaces: a CSS-only grid, no image request. */
+.sw-grid-bg {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-border) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-border) 70%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black 40%, transparent);
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Reduced motion: decorative and transitional animations run for 0 ms. Loading and progress indicators are exempt. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0ms !important;
+    transition-duration: 0ms !important;
+    animation-delay: 0ms !important;
+    transition-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+  }
+  .motion-exempt,
+  .motion-exempt::before,
+  .motion-exempt::after {
+    animation-duration: revert !important;
+    transition-duration: revert !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+/* Printing a report: only the report is printed. The shell, the navigation and the other panels are hidden. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-report,
+  #print-report * {
+    visibility: visible;
+  }
+  #print-report {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0;
+    background: #ffffff;
+    color: #000000;
+  }
+  #print-report a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

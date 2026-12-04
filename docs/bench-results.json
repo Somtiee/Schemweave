@@ -1,0 +1,23 @@
+{
+  "generatedBy": "scripts/bench.ts (reports only, never gates)",
+  "environment": {
+    "os": "Windows_NT 10.0.22000",
+    "cpu": "Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz",
+    "cpuCount": 4,
+    "node": "v25.3.0"
+  },
+  "workflowStep": {
+    "states": 100,
+    "transitions": 500,
+    "events": 2000,
+    "accepted": 800,
+    "totalMs": 1031.09,
+    "meanMsPerEvent": 0.5155,
+    "targetMs": 100
+  },
+  "validate": {
+    "elements": 1002,
+    "issues": 0,
+    "ms": 2.12
+  }
+}
