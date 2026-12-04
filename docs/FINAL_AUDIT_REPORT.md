@@ -1,6 +1,6 @@
 # Final audit report — 2026-12-04
 
-**Application decision: GO for the reviewed local-first MVP. Public release status: NO-GO while Vercel deployment and hosted smoke verification remain incomplete.** No critical security finding or failed production build was found in this audit.
+**Application decision: GO for the reviewed local-first MVP. Public release status: GO for the demonstrated local-first MVP after hosted smoke verification.** No critical security finding or failed production build was found in this audit.
 
 ## Evidence
 
@@ -10,7 +10,7 @@
 - Secret scanner: 685 files, zero matches. Synthetic fixture scanner, feature-matrix checker and Kiro-usage checker passed.
 - Production dependency audit: zero high or critical findings; two moderate findings in the exceljs/uuid dependency chain.
 - The complete 204-test browser suite was not rerun. Prior Phase 08B evidence reports its own coverage and intermittent history; this audit makes no claim that it freshly passed.
-- GitHub publication is verified at source commit e75b718 on main. The target production URL returned HTTP 404 and hosted behavior remains unverified.
+- GitHub publication is verified at source commit e75b718 on main. The target production URL returned HTTP 200; the hosted procurement build, publication, reload persistence and policy comparison passed in a fresh Chromium profile at 390 px.
 
 ## Product overview
 
@@ -22,4 +22,4 @@ Kiro produced the preserved specifications, steering and hook configurations and
 
 ## Decision boundaries
 
-The local-first MVP is ready to publish based on local checks. This is not a claim that the target URL serves this commit. See docs/DEPLOYMENT_EVIDENCE.md for Git and Vercel state, docs/SECURITY_AUDIT.md for security scope, docs/KNOWN_LIMITATIONS.md for remaining product limits, and docs/DEMO_VIDEO_HANDOFF.md for recording instructions.
+The local-first MVP is live at the target URL. The hosted smoke covered the key procurement path, with broader hosted coverage still open. See docs/DEPLOYMENT_EVIDENCE.md for Git and Vercel state, docs/SECURITY_AUDIT.md for security scope, docs/KNOWN_LIMITATIONS.md for remaining product limits, and docs/DEMO_VIDEO_HANDOFF.md for recording instructions.
