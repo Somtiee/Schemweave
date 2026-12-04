@@ -2,7 +2,7 @@
 
 **Weave your documents into software.**
 
-[Live application](https://schemweave.vercel.app/) · [Source repository](https://github.com/Somtiee/Schemweave)
+[Target deployment (pending)](https://schemweave.vercel.app/) · [Source repository](https://github.com/Somtiee/Schemweave)
 
 SCHEMWEAVE turns spreadsheets, PDF policies, and Word forms into a reviewed data model, source-linked rules, workflows, and a working browser application. The engine is deterministic and local-first. It does not require an AI service or cloud credentials. People should review the generated rules and workflow before use.
 

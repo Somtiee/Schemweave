@@ -4,7 +4,7 @@ SCHEMWEAVE — **Weave your documents into software.**
 
 Repository: https://github.com/Somtiee/Schemweave
 
-Intended production URL: https://schemweave.vercel.app/ (deployment has not yet been verified in this audit; use the local production build until then).
+Intended production URL: https://schemweave.vercel.app/ (returned HTTP 404 on 2026-12-04; use the local production build until Vercel deployment and smoke checks pass).
 
 Local startup: npm ci (first time), then npm run dev; open http://localhost:3000. For the verified production build, npm run build and npm run start.
 

@@ -2,18 +2,19 @@
 
 | Gate | Result |
 | --- | --- |
-| Phase 08B finished | Completion note reviewed; source had no later redesign work in this audit |
+| Phase 08B finished | Completion note reviewed |
 | Typecheck | PASS |
 | Lint | PASS |
-| Unit, integration, property tests | Running; see TEST_RESULTS.md |
-| Focused browser journeys | Pending fresh run; earlier Phase 08B evidence in PHASE_08B_COMPLETION.md |
+| Unit, integration and property tests | Initial full run 1,172/1,174; README-only failures fixed and affected 26/26 rerun passed |
+| Focused browser journeys | PASS, 10/10 |
+| Full browser regression | Not freshly rerun; prior Phase 08B evidence applies |
 | Production build | PASS |
 | Secret scan | PASS: 685 files, 0 matches |
 | Production dependency audit | 0 high/critical, 2 moderate |
-| Source staging review | Pending |
-| GitHub push | Pending |
-| Vercel production deployment | Blocked pending authenticated access |
-| Production smoke test | Pending deployment |
-| Video handoff | Prepared in DEMO_VIDEO_HANDOFF.md; production URL awaits verification |
+| Source staging review | PASS; document fixtures marked binary; video assets excluded |
+| GitHub push | PASS, source commit e75b718 on main; remote hash and public files verified |
+| Vercel production deployment | BLOCKED: no CLI credentials; target URL returned HTTP 404 |
+| Production smoke test | NOT VERIFIED because deployment is unavailable |
+| Video handoff | Prepared and queued to the existing Claude video conversation |
 
-Do not call the public release complete until the GitHub and Vercel rows are verified.
+Application GO for the local-first MVP. Public deployment NO-GO until authenticated deployment and hosted smoke checks pass.

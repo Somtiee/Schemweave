@@ -1,6 +1,6 @@
 # Final audit report — 2026-12-04
 
-**Application decision: GO for the reviewed local-first MVP. Public release status: incomplete until GitHub publication, Vercel deployment and hosted smoke verification are confirmed.** No critical security finding or failed production build was found in this audit.
+**Application decision: GO for the reviewed local-first MVP. Public release status: NO-GO while Vercel deployment and hosted smoke verification remain incomplete.** No critical security finding or failed production build was found in this audit.
 
 ## Evidence
 
@@ -10,7 +10,7 @@
 - Secret scanner: 685 files, zero matches. Synthetic fixture scanner, feature-matrix checker and Kiro-usage checker passed.
 - Production dependency audit: zero high or critical findings; two moderate findings in the exceljs/uuid dependency chain.
 - The complete 204-test browser suite was not rerun. Prior Phase 08B evidence reports its own coverage and intermittent history; this audit makes no claim that it freshly passed.
-- Hosted production behavior remains unverified.
+- GitHub publication is verified at source commit e75b718 on main. The target production URL returned HTTP 404 and hosted behavior remains unverified.
 
 ## Product overview
 
